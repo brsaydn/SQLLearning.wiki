@@ -1,6 +1,6 @@
 * **Select * From Products** -- Product tablosundaki kayıtları listeler
 
-* **Select ProductId, ProductName, UnitProduct From Products** -- Products tablosundaki *(tüm kayıtlar) yerine görünmesini istediğimiz fieldları listeler.
+* **Select **ProductId, ProductName, UnitProduct** From Products** -- Products tablosundaki *(tüm kayıtlar) yerine görünmesini istediğimiz fieldları listeler.
 
 * NOT: Bir execute içerisinde birden fazla komut satırı yazılmış ve sadece bir komutu çalıştırmak istiyorsak o komutu seçip komutu execute ederiz.
 * -- yorum satırı haline getirir.
