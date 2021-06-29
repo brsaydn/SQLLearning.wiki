@@ -7,7 +7,7 @@
 
 * **Select** ProductId, ProductName, UnitProduct * **From** Products -- Yanlamasına uzun tablolarda veya belirli fieldları başta görmek istediğimiz tablolarda * 'dan önce görmek istediğimiz fieldları yazarak hızlıca o kolonları başa getirebiliriz. İstediğimiz kolonlar başa gelerek devamında tüm tablo yeniden listelenir.
 
-* `Select * From Products Order By ProductName` -- tabloyu ProductName fieldına göre A-Z ye sıralı şekle getirip listeler. 
+* `Select * From Products Order By ProductName` -- **Order By** komutu tabloyu ProductName fieldına göre A-Z ye sıralı şekle getirip listeler. 
 * `Select * From Products Order By ProductName desc` -- desc komutu ile ProductName Z-A 'ya göre sıralı şekilde listelenir.
 
  
