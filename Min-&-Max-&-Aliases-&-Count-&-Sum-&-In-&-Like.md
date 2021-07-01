@@ -10,3 +10,4 @@
 
 `Select SUM(UnitsInStock) as TotalStock from Products` -- **SUM** komutu ile tablodu saysısal değer taşıyan ilgili fieldaki sayıları toplayarak gösterebilirz. 
 
+
