@@ -8,6 +8,10 @@
 
 `Select * From Products Where CategoryID = 1` -- Kategori ID 1 olan productları getir.
 
-`Select * From Products Where UnitPrice > 10.00 and UnitPrice < 25.00` -- Fiyatı 10 dan büyük ve 25 den küçük olan kayıtları listeler.
+`Select * From Products Where UnitPrice >= 10.00 and UnitPrice <= 25.00` -- Fiyatı 10 dan büyük ve 25 den küçük olan kayıtları listeler.
 
-`Select * From Products Where UnitPrice > 10.00 and UnitPrice < 25.00 Order By unitPrice` -- ve küçükten büyüğe listele.
+`Select * From Products Where UnitPrice >= 10.00 and UnitPrice <= 25.00 Order By unitPrice` -- ve küçükten büyüğe listele.
+
+**Between**
+
+`Select * From Products Where UnitPrice between 10.00 and 25.00 Order By unitPrice` -- **between** parametresi iki değer arasındaki değerleri listelemek için kullanılır.
