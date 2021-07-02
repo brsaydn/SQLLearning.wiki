@@ -10,4 +10,13 @@
 
 `Select SUM(UnitsInStock) as TotalStock from Products` -- **SUM** komutu ile tablodu saysısal değer taşıyan ilgili fieldaki sayıları toplayarak gösterebilirz. 
 
+// In Operator
+
+Select * From Customers Where Country in ('Germany','Francy')
+
+
+
+
+
+
 
