@@ -7,7 +7,7 @@
 `*         Join Categories as c `
 `*         on c.CategoryID = p.CategoryID`
 
---Üstte tüm kolonları birleştirdiğimiz örnekte bu sefer sadece istediğimiz field ları bırakarak gösterim sağlıyoruz.
+--Üstte tüm kolonları birleştirdiğimiz örnekte bu sefer sadece istediğimiz field ları filtreleyerek gösterim sağlıyoruz.
 
 **// Inner Join**
 
@@ -15,6 +15,8 @@
 `*         From Products as p`
 `*         Inner Join Categories as c `
 `*         on c.CategoryID = p.CategoryID`
+
+--Inner Join ile Join aynı sonucu verir.
 
 **// Left Join**
 
