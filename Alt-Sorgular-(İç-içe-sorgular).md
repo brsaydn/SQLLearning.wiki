@@ -1,9 +1,9 @@
 
 
 
-Sayfa sayısı en fazla olan kitaba ait bilgileri listeyen iç içe select sorugusu.
+// Sayfa sayısı en fazla olan kitaba ait bilgileri listeyen iç içe select sorugusu.
 
-select * from kitap where sayfasayisi in (select max(sayfasayisi) from kitap)
+`SELECT * FROM Kitap WHERE Sayfasayisi IN (SELECT MAX(Sayfasayisi) FROM Kitap)`
 
 
 Sayfa sayısı ortalama sayfa sayısından küçük olan kitapları listeleyen sorgu.
