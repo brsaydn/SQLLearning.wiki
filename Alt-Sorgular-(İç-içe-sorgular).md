@@ -1,3 +1,6 @@
+
+
+
 Sayfa sayısı en fazla olan kitaba ait bilgileri listeyen iç içe select sorugusu.
 
 select * from kitap where sayfasayisi in (select max(sayfasayisi) from kitap)
