@@ -1,3 +1,4 @@
+-- Rekortman ile kesişen kofra'ları bulan coğrafi sorgu. **SDO_RELATE** fonksiyonu ile Geoloc alanı kullanarak gerçekleştirilmiştir.
 `SELECT B.ID FROM MAESTRO_UEDAS.EXP_SBK_KOFRA_VIEW A, MAESTRO_UEDAS.SBK_REKORTMAN B`
 `WHERE SDO_RELATE(A.GEOLOC,B.GEOLOC, 'MASK=ANYINTERACT')='TRUE'`
 `;`
